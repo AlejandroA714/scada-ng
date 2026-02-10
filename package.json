@@ -35,7 +35,7 @@
     "idb": "^5.0.4",
     "jwt-decode": "^2.2.0",
     "material-design-icons": "^3.0.1",
-    "mongoose": "^5.9.26",
+    "mongoose": "^6.13.6",
     "ngx-indexed-db": "^5.0.5",
     "ngx-toastr": "^13.0.0",
     "rgbcolor": "^1.0.1",
